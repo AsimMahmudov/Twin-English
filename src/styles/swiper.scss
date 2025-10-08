@@ -1,0 +1,184 @@
+
+.swiper-pagination {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 3px;
+
+	position: absolute !important;
+	bottom: 0 !important;
+	left: 0;
+	width: 100%;
+
+	z-index: 900 !important;
+	padding: 15px;
+	border-top-left-radius: 30px;
+	border-top-right-radius: 30px;
+
+	-webkit-transform: translateZ(0);  
+	transform: translateZ(0);
+	will-change: transform;
+}
+ 
+ 
+.card-swiper-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  position: absolute !important;
+  bottom: 0 !important;  
+  left: 0;
+  width: 100%;
+  z-index: 10;
+
+  background:#F3F3F3 !important;
+  padding: 8px 15px;  
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+
+  /* iOS fix */
+  -webkit-transform: translateZ(0);
+  transform: translateZ(0);
+  will-change: transform;
+}
+
+.card-swiper-pagination-bullet {
+  width: 6px !important;
+  height: 6px !important;
+  border-radius: 50% !important;
+  background: rgba(255, 255, 255, 0.5) !important;
+  opacity: 1 !important;
+  transition: all 0.3s ease;
+  /* iOS fix */
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.card-swiper-pagination-bullet-active {
+  background: white !important;
+  width: 16px !important;
+  border-radius: 10px !important;  
+}
+
+.product-card-swiper .swiper-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  position: absolute !important;
+  bottom: 0 !important;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+
+  background: #F3F3F3 !important;  
+  padding: 8px 15px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+
+  -webkit-transform: translateZ(0);
+  transform: translateZ(0);
+  will-change: transform;
+}
+
+.product-card-swiper .swiper-pagination-bullet {
+  width: 6px !important;
+  height: 6px !important;
+  border-radius: 50% !important;
+  background: rgba(255, 255, 255, 0.5) !important;
+  opacity: 1 !important;
+  transition: all 0.3s ease;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.product-card-swiper .swiper-pagination-bullet-active {
+  background: white !important;
+  width: 16px !important;
+  border-radius: 10px !important;
+}
+
+
+
+/// details ///
+
+
+
+.details-swiper-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  position: absolute !important;
+  bottom: 0 !important;  
+  left: 0;
+  width: 100%;
+  z-index: 10;
+
+  background:#F3F3F3 !important;
+  padding: 8px 15px;  
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+
+  /* iOS fix */
+  -webkit-transform: translateZ(0);
+  transform: translateZ(0);
+  will-change: transform;
+}
+
+.details-swiper-pagination-bullet {
+  width: 6px !important;
+  height: 6px !important;
+  border-radius: 50% !important;
+  background: #3f0c2191 !important;
+  opacity: 1 !important;
+  transition: all 0.3s ease;
+  /* iOS fix */
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.details-swiper-pagination-bullet-active {
+  background: #3F0C21 !important;
+  width: 20px !important;
+  border-radius: 10px !important;  
+}
+
+.product-details-swiper .swiper-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  position: absolute !important;
+  bottom: 0 !important;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+
+  background: #F3F3F3 !important;  
+  padding: 8px 15px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+
+  -webkit-transform: translateZ(0);
+  transform: translateZ(0);
+  will-change: transform;
+}
+
+.product-details-swiper .swiper-pagination-bullet {
+  width: 6px !important;
+  height: 6px !important;
+  border-radius: 50% !important;
+  background: rgba(255, 255, 255, 0.5) !important;
+  opacity: 1 !important;
+  transition: all 0.3s ease;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.product-details-swiper .swiper-pagination-bullet-active {
+  background: #3F0C21 !important;
+  width: 20px !important;
+  border-radius: 10px !important;
+}

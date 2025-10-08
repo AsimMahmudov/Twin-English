@@ -1,0 +1,38 @@
+@use "./reset";
+@use "./phone-input";
+@use "./swiper.scss";
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+	--background: #0f0f1b;
+	--foreground: #303030;
+	--sidebar-width: 227px;
+}
+
+body {
+	color: var(--foreground);
+	background: var(--background);
+	font-family: Inter, sans-serif;
+	@extend %unscroll;
+}
+
+.container {
+	width: 100%;
+	max-width: 1350px;
+	margin: 0 auto;
+	padding: 0 10px;
+}
+
+.map {
+	iframe {
+		width: 100%;
+		height: 420px;
+		overflow: hidden;
+		border: none;
+	}
+}
+ 
