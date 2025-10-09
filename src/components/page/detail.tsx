@@ -56,7 +56,7 @@ export default function Detail() {
         {day.words.map((word, index) => (
           <li
             key={index}
-            className="flex items-center gap-2 justify-between p-2 rounded-xl bg-[#1e1e2e] hover:bg-[#25253a] transition-all duration-200 border border-[#2d2d44]"
+            className="flex items-center gap-2 text-[20px] justify-between p-2 rounded-xl bg-[#1e1e2e] hover:bg-[#25253a] transition-all h-[60px] duration-200 border border-[#2d2d44]"
           >
             <span className="text-gray-400 font-mono w-6 text-right">
               {index + 1}.
@@ -64,14 +64,14 @@ export default function Detail() {
             <strong className="text-purple-200 font-semibold min-w-[100px] flex-1 pl-3 truncate">
               {word.en}
             </strong>
-            <span className="text-gray-300 flex-2 text-center pl-4 truncate">
+            <span className="text-gray-300 flex-2 text-start pl-4 truncate">
               {word.ru}
             </span>
             <button
               onClick={() => speakWord(word.en)}
-              className="text-gray-300 hover:text-purple-400 transition cursor-pointer"
+              className="text-gray-300 hover:text-purple-400 flex items-center justify-center rounded-[10px] transition cursor-pointer h-[100%] w-[45px] bg-blue-950"
             >
-              <AiFillSound size={20} />
+              <AiFillSound size={25} />
             </button>
           </li>
         ))}
