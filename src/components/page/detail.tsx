@@ -3,6 +3,7 @@
 import { useParams } from "next/navigation";
 import Link from "next/link";
 import wordsData from "@/data/words";
+import { GoChevronLeft } from "react-icons/go";
 
 export default function Detail() {
 	const params = useParams<{ id: string }>();
@@ -33,53 +34,36 @@ export default function Detail() {
 	}
 
 	return (
-		<div className="min-h-screen bg-[#0f0f1b] text-gray-200 p-4 sm:p-6 md:p-8 max-w-4xl mx-auto font-sans">
-			<header className="mb-8">
+		<div className="container font-sans">
+			<div className="mb-8">
 				<Link
-					href="/"
-					className="inline-flex items-center gap-2 text-purple-400 font-bold hover:text-purple-300 transition">
-					⬅ Назад к списку дней
+					href="/words"
+					className="flex items-center text-3xl font-bold  text-white mb-2 mt-4">
+					<GoChevronLeft size={40} /> {day.name}
 				</Link>
-				<h1 className="text-3xl font-bold text-purple-300 mb-2 mt-4">
-					📅 {day.name}
-				</h1>
+
 				<p className="text-gray-400">
 					Количество слов:{" "}
 					<span className="font-semibold text-white">{day.words.length}</span>
 				</p>
-			</header>
+			</div>
 
-			<ul className="space-y-3">
+			<ul className="space-y-3 text-[#3b3b3b]">
 				{day.words.map((word, index) => (
 					<li
 						key={index}
 						onClick={() => speakWord(word.en)}
-						className="flex items-center gap-2 text-[20px] justify-between p-2 rounded-xl bg-[#1e1e2e] hover:bg-[#25253a] hover:border-[#3434ff] transition-all h-[60px] duration-200 border border-[#2d2d44]">
-						<span className="text-gray-400 font-mono w-6 text-right">
-							{index + 1}.
-						</span>
-						<strong className="text-purple-200 font-semibold min-w-[100px] flex-1 pl-3 truncate">
+						className="flex items-center border-2 hover:border-[#1100ff] hover:bg-[#dbdbdb] text-[20px] justify-between p-2 rounded-xl bg-white transition-all h-[60px] duration-200  ">
+						<span className="font-mono  text-right">{index + 1}.</span>
+						<h1 className="font-semibold text-[18px] min-w-[100px] flex-1 pl-1 truncate">
 							{word.en}
-						</strong>
-						<span className="text-gray-300 flex-2 text-start pl-4 truncate">
+						</h1>
+						<p className="flex-2 text-[18px] text-start pl-4 truncate">
 							{word.ru}
-						</span>
-						{/* <button
-							onClick={() => speakWord(word.en)}
-							className="text-gray-300 hover:text-purple-400 flex items-center justify-center rounded-[10px] transition cursor-pointer h-[100%] w-[45px] bg-blue-950">
-							<AiFillSound size={25} />
-						</button> */}
+						</p>
 					</li>
 				))}
 			</ul>
-
-			<footer className="mt-10">
-				<Link
-					href="/"
-					className="inline-flex items-center gap-2 text-purple-400 font-bold hover:text-purple-300 transition">
-					⬅ Назад к списку дней
-				</Link>
-			</footer>
 		</div>
 	);
 }
