@@ -155,8 +155,8 @@ export default function WeekFour() {
   ];
 
   return (
-    <div className="max-w-3xl mx-auto p-6">
-      <h1 className="text-3xl font-bold text-center mb-6">🗓 Неделя 4 — Past Simple</h1>
+    <div className="container !py-10">
+      <h1 className="text-3xl font-bold text-center mb-6 text-white">🗓 Неделя 4 — Past Simple</h1>
 
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 mb-6">
         {days.map((d, index) => (
@@ -165,7 +165,7 @@ export default function WeekFour() {
             onClick={() => setActiveDay(index + 1)}
             className={`p-2 rounded-lg text-sm font-medium transition ${
               activeDay === index + 1
-                ? "bg-red-600 text-white"
+                ? "bg-blue-600 text-white"
                 : "bg-gray-200 hover:bg-gray-300"
             }`}
           >

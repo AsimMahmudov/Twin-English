@@ -138,8 +138,8 @@ export default function WeekTen() {
 	];
 
 	return (
-		<div className="max-w-3xl mx-auto p-6">
-			<h1 className="text-3xl font-bold text-center mb-6">
+		<div className="container !py-10">
+			<h1 className="text-3xl font-bold text-center mb-6 text-white">
 				🗓 Week 10 — Passive Voice
 			</h1>
 
@@ -150,7 +150,7 @@ export default function WeekTen() {
 						onClick={() => setActiveDay(index + 1)}
 						className={`p-2 rounded-lg text-sm font-medium transition ${
 							activeDay === index + 1
-								? "bg-red-600 text-white"
+								? "bg-blue-600 text-white"
 								: "bg-gray-200 hover:bg-gray-300"
 						}`}
 					>

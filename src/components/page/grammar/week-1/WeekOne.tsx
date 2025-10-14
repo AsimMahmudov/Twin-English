@@ -218,7 +218,7 @@ export default function WeekOne() {
 	];
 
 	return (
-		<div className="max-w-3xl mx-auto p-6">
+		<div className="container !py-10">
 			<h1 className="text-3xl font-bold text-center mb-6 text-white">
 				🗓 Неделя 1 — Основа английской грамматики
 			</h1>
