@@ -17,7 +17,7 @@ const Header = () => {
 					<Link href="/grammar" className="text-white   transition font-medium">
 						Грамматика
 					</Link>
-					<Link href="/" className="text-white   transition font-medium">
+					<Link href="/words" className="text-white   transition font-medium">
 						Слова
 					</Link>
 
