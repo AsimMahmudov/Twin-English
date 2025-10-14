@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "@/styles/globals.scss";
 import Head from "./Head";
-import { Toaster } from "sonner";
+import LayoutPage from "@/components/layout/LayoutPage";
 
 const geistSans = localFont({
 	src: "./fonts/GeistVF.woff",
@@ -30,11 +30,7 @@ export default function RootLayout({
 			<Head />
 			<body
 				className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
-				{children}
-				<Toaster 
-          position="top-center"
-          richColors // красивые цвета для success/error
-        />
+				<LayoutPage>{children}</LayoutPage>
 			</body>
 		</html>
 	);
